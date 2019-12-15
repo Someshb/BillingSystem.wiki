@@ -5,7 +5,9 @@ By clicking on that link user can do some crud operation with CustomerModel.
 
 DB Script --
 --- Run the following Table and store procedure script in your database ---
+
 ----Table Script -----
+
 CREATE TABLE [dbo].[Customers](
 	[Id] [int] IDENTITY(1,1) NOT NULL,
 	[Name] [nvarchar](50) NULL,
@@ -25,7 +27,10 @@ CREATE TABLE [dbo].[Customers](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
+
+
 ---- Store Procedure ---
+
 
 --1.
 CREATE PROCEDURE [dbo].[CreateCustomer]
@@ -72,6 +77,7 @@ BEGIN
            ,@Region
       )
 END
+
 --2.
 CREATE PROCEDURE [dbo].[GetCustomerByName]
 	-- Add the parameters for the stored procedure here
@@ -84,6 +90,7 @@ BEGIN
 		
     SELECT * From [dbo].Customers WHERE [Name] LIKE '%' + @Name + '%';
 END
+
 
 --3.
 
@@ -119,9 +126,13 @@ BEGIN
 				,[HiringDate] = @HiringDate
 			    WHERE Id = @Id
 END
+
+
 --------------------------------- *************************  -------------------------------
 I have used the following technology in this project.
 -------------------------------------------------------------
+
+
 1. Dot Net core 2.1
 2. For good performance I have used  Dapper lite weight ORM.
 3. With Logger in your local drive [Change as per your requirements]
