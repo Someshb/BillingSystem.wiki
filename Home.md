@@ -18,9 +18,9 @@ Technology
 3. With Logger in your local drive [Change as per your requirements]
 4. After download to run the project successfully, please change the connection string in appsettings.json file.
    Please check the following portion -
-   **_**_ "ConnectionStrings": {_**_**
-    **_**_"BillingdbConnection": "Data Source=<%YourDBServer%>;Initial Catalog=BillingSystem;Integrated Security=True;Connection  Timeout=60;"_**_**
-  **_**_}_**_**
+   "ConnectionStrings": {
+    "BillingdbConnection": "Data Source=<%YourDBServer%>;Initial Catalog=BillingSystem;Integrated Security=True;Connection  Timeout=60;"
+  }
    
 5. Development IDE, Visual Studio 2019 community version
 
